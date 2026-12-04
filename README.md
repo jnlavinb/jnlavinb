@@ -17,4 +17,3 @@ I keep a hybrid profile: I design API integrations, analyze data (SQL, Python) a
 ### Contact
 
 [LinkedIn](https://www.linkedin.com/in/juan-nicol%C3%A1s-lav%C3%ADn-barros/) · nicolaslavin.b@gmail.com
--->
